@@ -1,0 +1,10 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "app.sndwich/sndwich",
+  "title": "Sndwich",
+  "description": "Write, plan, schedule and publish posts to X, Instagram, Telegram, Threads in your personas' voice",
+  "version": "1.0.0",
+  "websiteUrl": "https://sndwich.app/mcp",
+  "icons": [{ "src": "https://sndwich.app/brand/icon-192.png", "mimeType": "image/png", "sizes": ["192x192"] }],
+  "remotes": [{ "type": "streamable-http", "url": "https://sndwich.app/api/mcp" }]
+}
